@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>G FIT | Performance e Saúde</title>
+    <meta name="description" content="Treinamento personalizado, Pilates e performance em um espaço criado para sua evolução no Menino Deus, Porto Alegre." />
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Fallback JS -->
+    <noscript>
+      <style>
+        .reveal-fade-up, .reveal-clip, .animate-hero-item, .animate-hero-visual {
+          opacity: 1 !important;
+          transform: none !important;
+          clip-path: none !important;
+        }
+        .scroll-indicator, .cursor-dot, .cursor-outline {
+          display: none !important;
+        }
+      </style>
+    </noscript>
+  </head>
+  <body>
+    
+    <!-- Scroll Progress -->
+    <div class="scroll-progress" aria-hidden="true"></div>
+
+    <!-- Custom Cursor (Desktop only) -->
+    <div class="cursor-dot" id="cursor-dot" aria-hidden="true"></div>
+    <div class="cursor-outline" id="cursor-outline" aria-hidden="true"></div>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-menu" id="mobile-menu" aria-expanded="false">
+      <div class="mobile-menu-inner">
+        <ul class="mobile-nav-links">
+          <li class="stagger-item"><a href="#hero" class="mobile-link">01 / INÍCIO</a></li>
+          <li class="stagger-item"><a href="#about" class="mobile-link">02 / SOBRE</a></li>
+          <li class="stagger-item"><a href="#modalities" class="mobile-link">03 / TREINOS</a></li>
+          <li class="stagger-item"><a href="#plans" class="mobile-link">04 / PLANOS</a></li>
+          <li class="stagger-item"><a href="#footer" class="mobile-link">05 / CONTATO</a></li>
+        </ul>
+        <a href="#footer" class="btn-primary stagger-item mobile-cta">AGENDAR AULA EXPERIMENTAL</a>
+      </div>
+    </div>
+
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+      <div class="nav-container">
+        <div class="logo">
+          <!-- LOGO_IMAGE -->
+          <img src="https://scontent.cdninstagram.com/v/t51.2885-19/472342326_2085417968557821_5088505691858226772_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=104&ccb=7-5&_nc_sid=f7ccc5&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=_WJ4hw5IX28Q7kNvwH0sSoq&_nc_oc=Adpfu7gEXR0vSqzQOqOrcLkkSDDEoFI3rkgDYOLwlGFxmt2KVcZESATwizJzc5zBiE4&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_ss=7b689&oh=00_AQEi5xPc57rP5dq-I8yGPREDG2zoMv3XUZK0FbLF1_yj-Q&oe=6A83D6B1" alt="G FIT">
+        </div>
+        
+        <ul class="nav-links desktop-only">
+          <li><a href="#hero" class="nav-item">Início</a></li>
+          <li><a href="#about" class="nav-item">Sobre</a></li>
+          <li><a href="#modalities" class="nav-item">Treinos</a></li>
+          <li><a href="#plans" class="nav-item">Planos</a></li>
+          <li><a href="#environment" class="nav-item">Ambiente</a></li>
+          <li><a href="#footer" class="nav-item">Contato</a></li>
+        </ul>
+
+        <div class="nav-actions desktop-only">
+          <a href="#footer" class="btn-primary magnetic-btn nav-btn-cta">AGENDAR AULA EXPERIMENTAL</a>
+        </div>
+
+        <button class="hamburger mobile-only" id="hamburger" aria-label="Abrir Menu">
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+      </div>
+    </nav>
+
+    <!-- HERO SECTION 01 -->
+    <section id="hero" class="hero-section">
+      <!-- O letreiro de fundo foi escurecido e reduzido para não roubar a hierarquia -->
+      <div class="hero-bg-text" aria-hidden="true">LIMITES</div>
+      
+      <div class="hero-container">
+        <div class="hero-content">
+          <div class="hero-eyebrow animate-hero-item">G FIT • PERFORMANCE • SAÚDE</div>
+          <h1 class="hero-headline">
+            <span class="line"><span class="reveal-text">SUPERE</span></span>
+            <span class="line"><span class="reveal-text">SEUS</span></span>
+            <span class="line"><span class="reveal-text outline-text">LIMITES.</span></span>
+          </h1>
+          <p class="hero-description animate-hero-item">
+            A força encontra a funcionalidade. Treinamento personalizado, Pilates e performance em um espaço criado para sua evolução.
+          </p>
+          <div class="hero-actions animate-hero-item">
+            <a href="#plans" class="btn-primary magnetic-btn huge-btn">CONHECER PLANOS &rarr;</a>
+          </div>
+        </div>
+
+        <div class="hero-visual animate-hero-visual">
+          <div class="hero-image-wrapper">
+            <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?q=80&w=1470&auto=format&fit=crop" alt="Treinamento intenso na G FIT" class="hero-img parallax-img unified-photo">
+            <div class="hero-img-overlay"></div>
+          </div>
+          
+          <div class="hero-vertical-label">
+            <span>01</span>
+            <span class="line"></span>
+            <span>G FIT TRAINING EXPERIENCE</span>
+          </div>
+        </div>
+      </div>
+      
+      <div class="scroll-indicator animate-hero-item" aria-hidden="true">
+        <span>SCROLL TO EXPLORE</span>
+        <div class="scroll-arrow">&darr;</div>
+      </div>
+    </section>
+
+    <!-- ABOUT SECTION 02 -->
+    <section id="about" class="about-section">
+      <div class="section-container">
+        <div class="about-grid">
+          <div class="about-left reveal-fade-up">
+            <div class="section-label">02 / SOBRE A G FIT</div>
+            <h2 class="section-headline">
+              TREINO NÃO É<br>
+              SÓ REPETIÇÃO.<br>
+              <span class="highlight">É EVOLUÇÃO.</span>
+            </h2>
+            <p class="about-text">
+              Nossa missão é entregar excelência em cada movimento. Profissionais altamente capacitados, um ambiente acolhedor e focado no seu resultado. 
+            </p>
+          </div>
+          <div class="about-right">
+            <div class="about-img-wrapper reveal-clip">
+              <img src="https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?q=80&w=1470&auto=format&fit=crop" alt="Ambiente G Fit" class="about-img parallax-img unified-photo">
+            </div>
+            
+            <div class="about-differentials">
+              <div class="diff-item reveal-fade-up" style="--delay: 1">
+                <div class="diff-header">
+                  <span class="diff-num">01</span>
+                  <hr class="diff-line">
+                  <h3 class="diff-title">TREINO FUNCIONAL</h3>
+                </div>
+                <div class="diff-desc">Trabalha o corpo inteiro, melhorando força, flexibilidade e resistência cardiovascular.</div>
+              </div>
+              <div class="diff-item reveal-fade-up" style="--delay: 2">
+                <div class="diff-header">
+                  <span class="diff-num">02</span>
+                  <hr class="diff-line">
+                  <h3 class="diff-title">PILATES</h3>
+                </div>
+                <div class="diff-desc">Concentre-se na estabilidade, postura e força do core. Qualidade de vida para todas as idades.</div>
+              </div>
+              <div class="diff-item reveal-fade-up" style="--delay: 3">
+                <div class="diff-header">
+                  <span class="diff-num">03</span>
+                  <hr class="diff-line">
+                  <h3 class="diff-title">AMBIENTE PREMIUM</h3>
+                </div>
+                <div class="diff-desc">Espaço iluminado, acolhedor e professores atenciosos. E claro, um ótimo café!</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MODALITIES SECTION 03 -->
+    <section id="modalities" class="modalities-section">
+      <div class="section-container">
+        <div class="section-label reveal-fade-up">03 / MODALIDADES</div>
+        
+        <div class="modalities-list">
+          
+          <div class="modality-row reveal-fade-up">
+            <div class="modality-visual reveal-clip">
+              <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?q=80&w=1470&auto=format&fit=crop" alt="Treino Funcional" class="modality-img interactive-img unified-photo">
+              <div class="modality-overlay"></div>
+            </div>
+            <div class="modality-content">
+              <div class="mod-num">01</div>
+              <h3 class="mod-title">TREINO FUNCIONAL</h3>
+              <p class="mod-tags">Força • Resistência • Mobilidade</p>
+              <div class="mod-desc">Aulas focadas no movimento humano, otimizando seu corpo para os desafios do dia a dia e superando seus limites físicos.</div>
+            </div>
+          </div>
+
+          <div class="modality-row reverse reveal-fade-up">
+            <div class="modality-content">
+              <div class="mod-num">02</div>
+              <h3 class="mod-title">ELITE PILATES</h3>
+              <p class="mod-tags">Postura • Core • Estabilidade</p>
+              <div class="mod-desc">Controle corporal absoluto. Desenvolva sua flexibilidade e consciência corporal com acompanhamento premium.</div>
+            </div>
+            <div class="modality-visual reveal-clip">
+              <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?q=80&w=1470&auto=format&fit=crop" alt="Pilates" class="modality-img interactive-img unified-photo">
+              <div class="modality-overlay"></div>
+            </div>
+          </div>
+
+          <div class="modality-row reveal-fade-up">
+            <div class="modality-visual reveal-clip">
+              <img src="https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?q=80&w=1470&auto=format&fit=crop" alt="Treinamento Personalizado" class="modality-img interactive-img unified-photo">
+              <div class="modality-overlay"></div>
+            </div>
+            <div class="modality-content">
+              <div class="mod-num">03</div>
+              <h3 class="mod-title">PERSONALIZADO</h3>
+              <p class="mod-tags">Foco • Metas • Acompanhamento</p>
+              <div class="mod-desc">Atenção total aos seus objetivos. Planejamento exclusivo desenhado para a sua evolução contínua.</div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- MARQUEE 04 -->
+    <section class="marquee-section" aria-hidden="true">
+      <div class="marquee-container">
+        <div class="marquee-track">
+          <!-- Altura e tamanhos reduzidos via CSS para não roubar o foco principal -->
+          <span class="marquee-text">FORÇA • MOBILIDADE • <span class="outline">PERFORMANCE</span> • FOCO • EVOLUÇÃO • <span class="outline">G FIT</span> • </span>
+          <span class="marquee-text">FORÇA • MOBILIDADE • <span class="outline">PERFORMANCE</span> • FOCO • EVOLUÇÃO • <span class="outline">G FIT</span> • </span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ENVIRONMENT 05 -->
+    <section id="environment" class="environment-section">
+      <div class="section-container">
+        <div class="environment-header reveal-fade-up">
+          <div class="section-label">04 / AMBIENTE</div>
+          <h2 class="section-headline">CONHEÇA O<br>NOSSO ESPAÇO.</h2>
+        </div>
+        
+        <div class="environment-composition">
+          <!-- Todas as imagens do Unsplash agora foram validadas para evitar links quebrados -->
+          <div class="env-img-main reveal-clip">
+            <img src="https://images.unsplash.com/photo-1540497077202-7c8a3999166f?q=80&w=1470&auto=format&fit=crop" alt="Espaço G Fit Principal" class="parallax-img unified-photo">
+          </div>
+          <div class="env-text reveal-fade-up" style="--delay: 1">
+            <p>Mais do que equipamentos. Um ecossistema criado para motivar, desafiar e celebrar cada conquista sua.</p>
+          </div>
+          <div class="env-img-side-1 reveal-clip" style="--delay: 2">
+            <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?q=80&w=1470&auto=format&fit=crop" alt="Detalhe academia" class="parallax-img unified-photo" style="object-position: center top;">
+          </div>
+          <div class="env-img-side-2 reveal-clip" style="--delay: 3">
+            <img src="https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?q=80&w=1470&auto=format&fit=crop" alt="Equipamentos G Fit" class="parallax-img unified-photo" style="object-position: right center;">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRICING 06 -->
+    <section id="plans" class="pricing-section">
+      <div class="section-container">
+        <div class="section-label reveal-fade-up">05 / PLANOS</div>
+        
+        <div class="pricing-rows-container">
+          
+          <div class="pricing-row reveal-fade-up" style="--delay: 1">
+            <div class="pr-info">
+              <h3 class="pr-name">BASIC FIT</h3>
+              <p class="pr-desc">O essencial para manter seu corpo ativo.</p>
+            </div>
+            <ul class="pr-features">
+              <li>Acesso livre à musculação</li>
+              <li>Avaliação física mensal</li>
+              <li>Horário livre</li>
+            </ul>
+            <div class="pr-action">
+              <div class="pr-price">R$ 149<span class="period">/mês</span></div>
+              <a href="#footer" class="btn-text">MATRICULE-SE &rarr;</a>
+            </div>
+          </div>
+
+          <div class="pricing-row featured reveal-fade-up" style="--delay: 2">
+            <div class="pr-info">
+              <div class="pr-badge">ESCOLHA MAIS FREQUENTE</div>
+              <h3 class="pr-name highlight">PRO FUNCIONAL</h3>
+              <p class="pr-desc">A experiência completa da G FIT.</p>
+            </div>
+            <ul class="pr-features">
+              <li>Treino Funcional livre</li>
+              <li>Musculação inclusa</li>
+              <li>Acompanhamento nutricional</li>
+              <li>Brinde GFIT</li>
+            </ul>
+            <div class="pr-action">
+              <div class="pr-price highlight-price"><span class="currency">R$</span>229<span class="period">/mês</span></div>
+              <a href="#footer" class="btn-primary magnetic-btn">MATRICULE-SE</a>
+            </div>
+          </div>
+
+          <div class="pricing-row reveal-fade-up" style="--delay: 3">
+            <div class="pr-info">
+              <h3 class="pr-name">ELITE PILATES</h3>
+              <p class="pr-desc">Foco total em postura e core.</p>
+            </div>
+            <ul class="pr-features">
+              <li>Aulas de Pilates (3x/semana)</li>
+              <li>Acesso total integrado</li>
+              <li>Fisioterapia preventiva</li>
+            </ul>
+            <div class="pr-action">
+              <div class="pr-price">R$ 289<span class="period">/mês</span></div>
+              <a href="#footer" class="btn-text">MATRICULE-SE &rarr;</a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS 07 -->
+    <section id="reviews" class="testimonials-section">
+      <div class="section-container">
+        <div class="testimonials-layout">
+          <div class="testimonial-main reveal-fade-up">
+            <div class="stars">★★★★★</div>
+            <blockquote class="quote">
+              "Excelente opção de treino funcional ou pilates no bairro Menino Deus e arredores. Atendimento personalizado, profissionais extremamente qualificados!"
+            </blockquote>
+            <cite class="author">— Candice Fasolo</cite>
+          </div>
+          
+          <div class="testimonial-secondary-group reveal-fade-up" style="--delay: 1">
+            <div class="test-secondary">
+              <p>"Espaço de excelência em treinos personalizados, com profissionais capacitados e muito legais. Eu adoro!"</p>
+              <span class="sec-author">— Camila Silva</span>
+            </div>
+            <hr class="test-line">
+            <div class="test-secondary">
+              <p>"Ótimo lugar pra quem tá procurando uma academia. Os professores ensinam com muita paciência. Recomendo de olhos fechados!"</p>
+              <span class="sec-author">— Angela Pimentel</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FINAL CTA 08 -->
+    <section class="final-cta-section reveal-clip">
+      <div class="final-cta-bg">
+        <!-- Imagem corrigida, ID válido -->
+        <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?q=80&w=1470&auto=format&fit=crop" class="unified-photo" alt="Treino G Fit">
+        <div class="overlay"></div>
+      </div>
+      <div class="section-container final-cta-content reveal-fade-up" style="--delay: 1">
+        <h2 class="final-headline">PRONTO PARA<br>SUPERAR SEUS<br><span class="highlight">LIMITES?</span></h2>
+        <p class="final-desc">Sua evolução pode começar hoje. Junte-se à G FIT.</p>
+        <a href="#footer" class="btn-primary huge-btn magnetic-btn">AGENDAR AULA EXPERIMENTAL &rarr;</a>
+      </div>
+    </section>
+
+    <!-- FOOTER 09 -->
+    <footer id="footer" class="footer-section">
+      <div class="section-container">
+        <div class="footer-grid">
+          
+          <div class="footer-brand">
+            <h2 class="footer-logo-text">G FIT</h2>
+            <p class="footer-tagline">MOVIMENTO. PERFORMANCE. EVOLUÇÃO.</p>
+          </div>
+
+          <div class="footer-links">
+            <h4>NAVEGAÇÃO</h4>
+            <ul>
+              <li><a href="#hero">Início</a></li>
+              <li><a href="#about">Sobre</a></li>
+              <li><a href="#modalities">Treinos</a></li>
+              <li><a href="#plans">Planos</a></li>
+              <li><a href="#environment">Ambiente</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-contact">
+            <h4>CONTATO & ENDEREÇO</h4>
+            <p>Av. Getúlio Vargas, 693<br>Menino Deus, Porto Alegre - RS, 90150-005</p>
+            <p>Telefone: (51) 99589-5380</p>
+            <p>Horário: Aberto · Fecha 21:00</p>
+            <div class="social-links">
+              <!-- TODO: Inserir links reais -->
+              <a href="#" class="social-link" aria-label="Acessar Instagram da G Fit">Instagram</a>
+              <a href="#" class="social-link" aria-label="Entrar em contato via WhatsApp">WhatsApp</a>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="footer-bottom">
+          <hr class="footer-line">
+          <div class="bottom-content">
+            <p>&copy; 2026 G FIT ACADEMIA.</p>
+            <p>DESIGNED FOR PERFORMANCE.</p>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
